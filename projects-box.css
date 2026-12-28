@@ -1,0 +1,35 @@
+html{scrollbar-color:#2b2b2b #000}
+#projects.projects-section{background:#000;min-height:100vh;padding:80px 0 16px}
+#projects .section-title{margin-bottom:.5rem}
+#projects .section-underline{margin-bottom:1rem}
+#projects .section-title{color:#fff}
+#pbox{position:relative;height:460px;perspective:1600px;display:flex;justify-content:center;align-items:center}
+#pbox .hit{position:relative;width:600px;height:420px;flex:none}
+#pbox .rig{position:absolute;left:50%;top:65%;transform-style:preserve-3d;transform:rotateX(-25deg) rotateY(-38deg)}
+#pbox .f,#pbox .c{position:absolute;box-sizing:border-box}
+#pbox .f{background:#0b0d09;border:1px solid #3d4a22;pointer-events:none}
+#pbox .lid{transform-origin:50% 0;transform:translate3d(-210px,-2px,-120px) rotateX(90deg);transition:transform .8s cubic-bezier(.3,1.2,.4,1);background:linear-gradient(#1a1d16,#0a0b08)}
+#pbox .open .lid{transform:translate3d(-210px,-2px,-120px) rotateX(192deg)}
+#pbox .c{left:-110px;top:-75px;width:220px;height:150px;padding:12px 14px;border:2px solid #7c9a32;border-radius:10px;background:#10160a;color:#a9cc4d;font:600 13px Inter,sans-serif;opacity:0;cursor:pointer;transform:translate3d(var(--x),45px,0) rotateY(90deg);transition:transform .45s cubic-bezier(.3,1.4,.4,1),opacity .3s,background .25s,border-color .25s,box-shadow .25s;transition-delay:0s}
+#pbox .c svg{width:36px;height:36px;margin-top:16px;display:block}
+#pbox .open .c{opacity:1;transform:translate3d(var(--x),0,0) rotateY(90deg)}
+#pbox .open .c.on{transform:translate3d(var(--x),-48px,0) rotateY(90deg);border-color:var(--k);color:#fff;background:color-mix(in srgb,var(--k) 30%,#05050a);box-shadow:0 0 26px var(--k)}
+#pview{position:fixed;inset:0;z-index:9999;overflow:auto;background:color-mix(in srgb,var(--k) 12%,#030305);color:#eee;clip-path:inset(var(--from));visibility:hidden;transition:clip-path .6s cubic-bezier(.7,0,.2,1),visibility 0s .6s}
+#pview.show{clip-path:inset(0);visibility:visible;transition:clip-path .6s cubic-bezier(.7,0,.2,1)}
+#pview .in{max-width:620px;margin:auto;padding:90px 24px}
+#pview h3{font:700 clamp(28px,6vw,48px)/1.15 Poppins,sans-serif;color:#fff;margin:0 0 16px}
+#pview p,#pview li{color:#cfd2da;line-height:1.7}
+#pview ul{padding-left:20px;margin:16px 0}
+#pview .badge{display:inline-block;margin:0 8px 8px 0}
+#pview button,#pview a{font:600 15px Inter,sans-serif;border:1px solid var(--k);border-radius:8px;padding:11px 18px;cursor:pointer;text-decoration:none}
+#pview button{position:absolute;top:20px;right:20px;background:none;color:#fff}
+#pview a{display:inline-block;margin-top:20px;background:var(--k);color:#000}
+@media (prefers-reduced-motion:reduce){#pbox *,#pview{transition:none!important}}
+
+/* glow effect so the closed box is clearly visible.
+   Outer glow goes on .hit: box-shadow on the 3D faces makes them cut into each other */
+#pbox .f{background:#18220c;border:2px solid #a6e22e;box-shadow:inset 0 0 28px rgba(166,226,46,.45)}
+#pbox .lid{background:linear-gradient(#35491a,#161f0a)}
+#pbox .hit{animation:boxglow 2.4s ease-in-out infinite}
+@keyframes boxglow{0%,100%{filter:drop-shadow(0 0 8px rgba(166,226,46,.7)) drop-shadow(0 0 22px rgba(166,226,46,.4))}50%{filter:drop-shadow(0 0 14px #a6e22e) drop-shadow(0 0 38px rgba(166,226,46,.7))}}
+@media (prefers-reduced-motion:reduce){#pbox .hit{animation:none;filter:drop-shadow(0 0 14px rgba(166,226,46,.8))}}

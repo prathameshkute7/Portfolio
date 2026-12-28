@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prathamesh Kute - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="projects-box.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663766048774/JZmMN7GNtZzcfQCRAj8N9P/logo-oE3RikvJ8k8ZnZVdkLGa5v.webp" alt="Prathamesh" class="logo">
+                <span class="brand-text">Prathamesh Kute</span>
+            </div>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">
+                Building Data-Driven
+                <span class="accent-text">Solutions</span>
+            </h1>
+            <p class="hero-description">
+                Final Year student obsessed with turning data into insights. I bridge the gap between databases and design,
+                crafting solutions that are both technically sound and user-friendly.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                    Get in Touch
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </button>
+                <a href="https://www.linkedin.com/in/prathamesh-kute-5a7935360/" target="_blank" class="btn btn-outline">
+                    View LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="section-underline"></div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm a passionate developer and data enthusiast currently pursuing my B.Sc. in Information Technology. With
+                        hands-on experience in programming languages like Python, Java, C, and C++, I've developed a strong foundation
+                        in software development and database management.
+                    </p>
+                    <p>
+                        My journey has been about learning through doing. From building database-driven applications to analyzing
+                        complex datasets, I'm constantly seeking opportunities to apply my skills to real-world challenges and
+                        contribute to meaningful tech projects.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" class="social-icon" title="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/prathamesh-kute-5a7935360/" target="_blank" class="social-icon" title="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.475-2.236-1.986-2.236-1.081 0-1.722.722-2.004 1.418-.103.249-.129.597-.129.946v5.441h-3.554s.05-8.836 0-9.754h3.554v1.391c.43-.667 1.204-1.616 2.923-1.616 2.135 0 3.735 1.395 3.735 4.393v5.586zM5.337 8.855c-1.144 0-1.915-.758-1.915-1.704 0-.951.77-1.704 1.956-1.704 1.184 0 1.915.753 1.948 1.704 0 .946-.764 1.704-1.989 1.704zm1.581 11.597H3.635V9.558h3.283v10.894zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/>
+                            </svg>
+                        </a>
+                        <!-- Fixed: Direct open Gmail in About Section -->
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=prathameshkute57@gmail.com" target="_blank" class="social-icon" title="Email">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="about-cards">
+                    <div class="about-card">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon">
+                            <polyline points="12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5 12 3"></polyline>
+                        </svg>
+                        <h3>Programming</h3>
+                        <p>Proficient in Python, Java, C, C++, and web technologies</p>
+                    </div>
+                    <div class="about-card">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                        </svg>
+                        <h3>Databases</h3>
+                        <p>Strong foundation in SQL, DBMS, and MySQL</p>
+                    </div>
+                    <div class="about-card">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                        <h3>Data Analysis</h3>
+                        <p>Experience with data analysis and engineering</p>
+                    </div>
+                    <div class="about-card">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon">
+                            <polyline points="12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5 12 3"></polyline>
+                        </svg>
+                        <h3>Tools</h3>
+                        <p>Git, GitHub, VS Code, Linux basics</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+   <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="section-underline"></div>
+
+            <!-- Strict 2x2 Grid Layout -->
+            <div class="projects-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;">
+                
+                <!-- Project 1: Student Management System -->
+                <a href="https://github.com/prathameshkute7/Student-Management-System" target="_blank" style="text-decoration: none; color: inherit; display: flex;">
+                    <div class="project-card" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3 class="project-title">Student Management System</h3>
+                            <p class="project-description">
+                                A database-driven application for managing student records with CRUD functionalities
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Implemented CRUD operations for efficient data management</li>
+                                <li>Integrated Python with MySQL for secure data storage</li>
+                                <li>Designed user-friendly interface for record maintenance</li>
+                            </ul>
+                        </div>
+                        <div class="tech-badges" style="margin-top: 15px;">
+                            <span class="badge">Python</span>
+                            <span class="badge">MySQL</span>
+                            <span class="badge">SQL</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 2: Certificate Verification System -->
+                <a href="https://github.com/prathameshkute7/Certificate-Verification-System/blob/main/README.md" target="_blank" style="text-decoration: none; color: inherit; display: flex;">
+                    <div class="project-card" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3 class="project-title">Certificate Verification System</h3>
+                            <p class="project-description">
+                                A secure and efficient web application for generating, managing, and verifying internship certificates with unique ID-based search functionality.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Bulk student data upload via CSV/Excel for quick processing</li>
+                                <li>Automatic generation of professional PDF certificates</li>
+                                <li>Unique Certificate ID based search and verification system</li>
+                            </ul>
+                        </div>
+                        <div class="tech-badges" style="margin-top: 15px;">
+                            <span class="badge">HTML5</span>
+                            <span class="badge">CSS</span>
+                            <span class="badge">JavaScript</span>
+                            <span class="badge">PHP</span>
+                            <span class="badge">MySQL</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 3: Naya Project -->
+                <a href="https://github.com/prathameshkute7/Car-Analytics-Hub-/blob/main/README.md" target="_blank" style="text-decoration: none; color: inherit; display: flex;">
+                    <div class="project-card" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3 class="project-title">Car Analytics Hub</h3>
+                            <p class="project-description">
+                                An interactive automotive analytics and performance comparison dashboard designed for vehicle research.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Implemented dynamic brand filtering for seamless user navigation.</li>
+                                <li>Integrated Flask and Chart.js for real-time performance visualization.</li>
+                                <li>Designed a responsive dark-theme interface using Bootstrap 5.</li>
+                            </ul>
+                        </div>
+                        <div class="tech-badges" style="margin-top: 15px;">
+                            <span class="badge">Python</span>
+                            <span class="badge">Flask</span>
+                            <span class="badge">JavaScript</span>
+                            <span class="badge">Chart.js</span>
+                            <span class="badge">Bootstrap 5</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 4: Ek aur Naya Project -->
+                <a href="https://github.com/prathameshkute7/Khata-Book-Inventory-Ledger-/blob/main/README.md" target="_blank" style="text-decoration: none; color: inherit; display: flex;">
+                    <div class="project-card" style="width: 100%; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3 class="project-title">Khata Book & Inventory Management</h3>
+                            <p class="project-description">
+                                A web-based digital ledger application designed for local retail shops to replace traditional paper diaries with automated tracking.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Integrated SheetJS for seamless Excel spreadsheet and CSV data uploads.</li>
+                                <li>Implemented automated rate calculations and customer credit profiling for accurate ledger maintenance.</li>
+                                <li>Designed an interactive Looker Studio dashboard for real-time stock and sales data visualization.</li>
+                            </ul>
+                        </div>
+                        <div class="tech-badges" style="margin-top: 15px;">
+                            <span class="badge">HTML</span>
+                            <span class="badge">JavaScript</span>
+                            <span class="badge">SheetJS</span>
+                            <span class="badge">Google Data Studio</span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+ <!-- Education Section -->
+    <section class="section education-section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="section-underline"></div>
+
+            <div class="education-timeline">
+                <div class="education-item current">
+                    <div class="education-content">
+                        <h3>B.Sc. Information Technology</h3>
+                        <p>MGM's Dr. G.Y. Pathrikar College of CS and IT</p>
+                    </div>
+                    <div class="education-meta">
+                        <span class="badge badge-accent">Current</span>
+                        <p>In Progress (4th Year)</p>
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>HSC (12th)</h3>
+                        <p>Deogiri College, Chhatrapati Sambhajinagar</p>
+                    </div>
+                    <div class="education-meta">
+                        <p>Completed</p>
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>SSC (10th)</h3>
+                        <p>Shishu Vikas Kendra, Chhatrapati Sambhajinagar</p>
+                    </div>
+                    <div class="education-meta">
+                        <p>Completed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="skills">
+  <div class="skills-wrapper">
+    <h2 class="skills-title">My Technical Toolkit</h2>
+    <p class="skills-subtitle">Continuously evolving, I stay sharp by mastering the latest technologies.</p>
+    <div class="globe-wrapper">
+      <div class="globe-inner" id="globe"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Certifications Section -->
+    <section class="section certifications-section">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="section-underline"></div>
+
+            <div class="certifications-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+                
+                <!-- 1. Certificate 1: Python (IIT Bombay) -->
+                <a href="certificate.pdf" target="_blank" class="cert-card-link" style="text-decoration: none; color: inherit; display: block;">
+                    <div class="cert-card" style="cursor: pointer; height: 100%;">
+                        <div class="cert-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Certificate of Web Development Intern</h3>
+                        <p>Amdox Technologies</p>
+                        <p class="cert-date">February 16, 2026</p>
+                    </div>
+                </a>
+
+                <!-- 2. Certificate 2: Data Analysis Intern (Cognifyz) -->
+                <a href="Prathamesh Dnyaneshwar Kute.pdf" target="_blank" class="cert-card-link" style="text-decoration: none; color: inherit; display: block;">
+                    <div class="cert-card" style="cursor: pointer; height: 100%;">
+                        <div class="cert-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Certificate of Data Analysis Intern</h3>
+                        <p>Cognifyz</p>
+                        <p class="cert-date">December 11, 2025</p>
+                    </div>
+                </a>
+
+                <!-- 3. Certificate 3: AI-first Software Engineering (Infosys Springboard) -->
+                <!-- Note: Apni Infosys waali PDF file ka exact naam yahan likhein (jaise infosys.pdf) -->
+                <a href="cert3.pdf" target="_blank" class="cert-card-link" style="text-decoration: none; color: inherit; display: block;">
+                    <div class="cert-card" style="cursor: pointer; height: 100%;">
+                        <div class="cert-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>AI-first Software Engineering</h3>
+                        <p>Infosys Springboard</p>
+                        <p class="cert-date">January 27, 2026</p>
+                    </div>
+                </a>
+
+                <!-- 4. Certificate 4: Faculty Development Programme on Python (IIT Bombay / Spoken Tutorial) -->
+                <!-- Note: Apni doosri PDF file ka exact naam yahan likhein (jaise fdp-python.pdf) -->
+                <a href="cert4.pdf" target="_blank" class="cert-card-link" style="text-decoration: none; color: inherit; display: block;">
+                    <div class="cert-card" style="cursor: pointer; height: 100%;">
+                        <div class="cert-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>FDP on Python 3.4.3</h3>
+                        <p>IIT Bombay (Spoken Tutorial)</p>
+                        <p class="cert-date">December 15, 2023</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="section-title">Let's Build Something Together</h2>
+                <p class="contact-description">
+                    I'm always interested in hearing about new projects and opportunities. Feel free to reach out!
+                </p>
+                <div class="contact-buttons">
+                    <!-- Fixed: Button code cleaned and direct Gmail link added -->
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=prathameshkute57@gmail.com" target="_blank" class="btn btn-primary">
+                        Send Email →
+                    </a>
+                    <a href="https://www.linkedin.com/in/prathamesh-kute-5a7935360/" target="_blank" class="btn btn-outline">
+                        Connect on LinkedIn
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663766048774/JZmMN7GNtZzcfQCRAj8N9P/logo-oE3RikvJ8k8ZnZVdkLGa5v.webp" alt="Prathamesh" class="logo">
+                    <span>Prathamesh Kute</span>
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com" target="_blank" title="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/prathamesh-kute-5a7935360/" target="_blank" title="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.475-2.236-1.986-2.236-1.081 0-1.722.722-2.004 1.418-.103.249-.129.597-.129.946v5.441h-3.554s.05-8.836 0-9.754h3.554v1.391c.43-.667 1.204-1.616 2.923-1.616 2.135 0 3.735 1.395 3.735 4.393v5.586zM5.337 8.855c-1.144 0-1.915-.758-1.915-1.704 0-.951.77-1.704 1.956-1.704 1.184 0 1.915.753 1.948 1.704 0 .946-.764 1.704-1.989 1.704zm1.581 11.597H3.635V9.558h3.283v10.894zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/>
+                        </svg>
+                    </a>
+                    <!-- Footer Email Link (Already perfect) -->
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=prathameshkute57@gmail.com" target="_blank" title="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <p class="footer-text">©Prathamesh Kute.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="projects-box.js"></script>
+</body>
+</html>
